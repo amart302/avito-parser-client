@@ -2,7 +2,7 @@ import './App.css';
 import { useEffect, useState } from 'react';
 import { io, Socket } from 'socket.io-client';
 
-const WS_URL = 'http://localhost:3000';
+const WS_URL = 'https://mindfully-punctual-butterfish.cloudpub.ru/';
 
 interface IMessage {
     text: string;
